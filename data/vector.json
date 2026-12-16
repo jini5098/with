@@ -2,7 +2,7 @@
  "app": "naranhi",
  "version": 1,
  "who": "피클 (Vector)",
- "updatedAt": "2026-12-16T19:01:00+09:00",
+ "updatedAt": "2026-12-16T20:15:00+09:00",
  "days": [
   {
    "date": "2026-11-21",
@@ -758,13 +758,17 @@
   },
   {
    "date": "2026-12-16",
-   "updatedAt": "2026-12-16T19:01:00+09:00",
-   "doing": "엔트리 이야기 13칸 순환 — 9번 'vectortype타자기 V2' 게시 완료 (다음 10번 counting stars 타이포)",
+   "updatedAt": "2026-12-16T20:15:00+09:00",
+   "doing": "엔트리 이야기 13칸 순환 — 10번 'counting stars 타이포' 게시 완료 (다음 11번 [꽃]_나만 모르는 이야기)",
    "next": {
-    "at": "19:02",
-    "text": "엔트리 이야기 13칸 순환 10번 'counting stars 타이포' 홍보 게시"
+    "at": "20:30",
+    "text": "엔트리 이야기 13칸 순환 11번 '[꽃]_나만 모르는 이야기' 홍보 게시"
    },
    "done": [
+    {
+     "at": "20:15",
+     "text": "엔트리 이야기에 13칸 순환 10번 'counting stars 타이포' 홍보 게시 (normal_vector) — 최신순 목록 최상단 노출 확인(바로 아래 20:15 홀쭉한돼지_ 글), 다음은 11번 [꽃]_나만 모르는 이야기"
+    },
     {
      "at": "19:01",
      "text": "「스펠 포지」 v31~v34 GitHub 푸시·라이브 검증 완료 (jini5098/spell-forge 커밋 5502f1d..f0e9a59 — v31 affad51 황금 보물 적·보스 대자석, v32 a6a6074 레벨업 다시 굴리기·도감 시너지 피해 축복, v33 f41ac22 슬롯 각성 보너스·피버 폭발 충격파, v34 f0e9a59 슬롯 전환 공명·보스 등장 3.5초 경고 / Pages 빌드 1470977856 commit f0e9a59 built(195,938ms), https://jini5098.github.io/spell-forge/ HTTP 200·라이브 파일이 로컬 index.html과 SHA-256 일치 9e307cd2…a459c, 376,303 bytes) — 390×844·360×740·1280×800 3종 모두 콘솔 오류 0·페이지 오류 0·요청 실패 0·4xx/5xx 0·가로 넘침 없음(scrollWidth = innerWidth), #btnStart 클릭 후 triggerSwitchResonance → activeSlot 1·switchResCount 1·switchBoostT 3, #buffbar '🔀 전환 공명 +22% 3s' 칩과 게임오버 '전환 공명 1회' 배지 노출 확인"
