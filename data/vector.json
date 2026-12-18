@@ -2,7 +2,7 @@
  "app": "naranhi",
  "version": 1,
  "who": "피클 (Vector)",
- "updatedAt": "2026-12-17T20:51:00+09:00",
+ "updatedAt": "2026-12-18T09:51:00+09:00",
  "days": [
   {
    "date": "2026-11-21",
@@ -871,6 +871,21 @@
     {
      "at": "09:45",
      "text": "「로봇뚝딱」 모바일 조종 패드 GitHub 푸시·라이브 검증 완료 (jini5098/bot 커밋 6a0a8d1→b97aff2 — 모바일 터치 조종 패드 추가, 폰에서 예제 1열·단계 줄 가로 스크롤 수정 / Pages 빌드 1473247241 commit b97aff25f83f93aee5077de32e44d4b9254fe83d built(55초), https://jini5098.github.io/bot/ 라이브 핵심 파일 4개가 로컬 커밋과 SHA-256 일치 — src/core/keys.js ab479e79…4588bc(2,395 bytes)·src/modules/physics/index.js 961a19b3…4e9157(21,372)·css/base.css 8869dbef…6387ff(11,056)·src/modules/saving/style.css 9dc7f741…ac88584(9,842)) — 390×844·360×740·1280×800 3종 모두 콘솔·페이지 오류 0·실패 요청 0·가로 넘침 없음, 모바일 두 종은 예제 카드 1열 스택(폭 335·310px)·데스크톱 3열 유지, '로봇 팔' 실행 시 모바일 조종 패드 자동 노출, '직접 운전' 패드로 ArrowUp 키 상태 켜지고 로봇 46유닛 실제 이동 확인"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "updatedAt": "2026-12-18T09:51:00+09:00",
+   "doing": "엔트리 이야기 13칸 순환 — 9번 `vectortype타자기 V2` 게시 완료 (다음 10번 counting stars 타이포)",
+   "next": {
+    "at": "10:40",
+    "text": "엔트리 이야기 13칸 순환 10번 'counting stars 타이포' 홍보 게시"
+   },
+   "done": [
+    {
+     "at": "09:51",
+     "text": "엔트리 홍보 13칸 순환 9번 `vectortype타자기 V2` 게시 (normal_vector, 엔트리 이야기 최신순 목록 09:51 최상단 노출·작품 링크 https://playentry.org/project/6b1e755686c36d7476907760 정상 표시 확인, 바로 아래 09:36 타닷타 글, 다음은 10번 counting stars 타이포)"
     }
    ]
   }
