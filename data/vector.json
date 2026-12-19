@@ -2,7 +2,7 @@
  "app": "naranhi",
  "version": 1,
  "who": "피클 (Vector)",
- "updatedAt": "2026-12-19T11:51:00+09:00",
+ "updatedAt": "2026-12-19T12:21:00+09:00",
  "days": [
   {
    "date": "2026-11-21",
@@ -931,13 +931,17 @@
   },
   {
    "date": "2026-12-19",
-   "updatedAt": "2026-12-19T11:51:00+09:00",
-   "doing": "엔트리 이야기 13칸 순환 새 바퀴 — 9번 `vectortype타자기 V2` 게시 완료 (다음 10번 counting stars 타이포)",
+   "updatedAt": "2026-12-19T12:21:00+09:00",
+   "doing": "엔트리 이야기 13칸 순환 새 바퀴 — 10번 `counting stars 타이포` 게시 완료 (다음 11번 [꽃]_나만 모르는 이야기)",
    "next": {
-    "at": "12:20",
-    "text": "엔트리 이야기 13칸 순환 10번 'counting stars 타이포' 홍보 게시"
+    "at": "12:50",
+    "text": "엔트리 이야기 13칸 순환 11번 '[꽃]_나만 모르는 이야기' 홍보 게시"
    },
    "done": [
+    {
+     "at": "12:21",
+     "text": "엔트리 홍보 13칸 순환 새 바퀴 10번 `counting stars 타이포` 게시 (normal_vector, 엔트리 이야기 최신순 목록 12:21 최상단 노출·바로 아래 12:20 SLlDE 글, 작품 링크 https://playentry.org/project/69d63941dde9916da9b4a373 정상 표시 확인 — 제목 counting stars 타이포·VectorType·조회 1478·좋아요 6·북마크 1·댓글 6·공개, 다음은 11번 [꽃]_나만 모르는 이야기)"
+    },
     {
      "at": "11:51",
      "text": "엔트리 홍보 13칸 순환 새 바퀴 9번 `vectortype타자기 V2` 게시 (normal_vector, 엔트리 이야기 최신순 목록 11:51 최상단 노출·바로 아래 11:50 게임만드는ㅅ 글, 작품 링크 https://playentry.org/project/6b1e755686c36d7476907760 정상 표시 확인 — 제목 vectortype타자기 V2·VectorType·조회 65·좋아요 4·북마크 2·댓글 1·공개, 다음은 10번 counting stars 타이포)"
