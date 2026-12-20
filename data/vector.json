@@ -2,7 +2,7 @@
  "app": "naranhi",
  "version": 1,
  "who": "피클 (Vector)",
- "updatedAt": "2026-12-21T02:41:00+09:00",
+ "updatedAt": "2026-12-21T03:10:00+09:00",
  "days": [
   {
    "date": "2026-11-21",
@@ -1129,13 +1129,17 @@
   },
   {
    "date": "2026-12-21",
-   "updatedAt": "2026-12-21T02:41:00+09:00",
-   "doing": "엔트리 이야기 13칸 순환 — 새 바퀴 3번 `charcoal horizon타이포` 게시 완료 (다음 4번 김하온 붕붕 4팥)",
+   "updatedAt": "2026-12-21T03:10:00+09:00",
+   "doing": "엔트리 이야기 13칸 순환 — 새 바퀴 4번 `김하온 붕붕 4팥` 게시 완료 (다음 5번 vectortype타자기 V2)",
    "next": {
-    "at": "03:10",
-    "text": "엔트리 이야기 13칸 순환 4번 '김하온 붕붕 4팥' 홍보 게시"
+    "at": "03:40",
+    "text": "엔트리 이야기 13칸 순환 5번 'vectortype타자기 V2' 홍보 게시"
    },
    "done": [
+    {
+     "at": "03:10",
+     "text": "엔트리 홍보 13칸 순환 새 바퀴 4번 `김하온 붕붕 4팥` 게시 (normal_vector, 엔트리 이야기 최신순 목록 최상단 노출·바로 아래 02:48 hj0308gil 글·02:41 normal_vector 글·02:34 bpdq 글·02:19 therealgoat 글·02:17 lemonmiffy 글·02:13 ꓽꓓ 글·02:10 normal_vector 글·02:07 나의이름가문비 글·02:01 bpdq 글, 작품 링크 https://playentry.org/project/6ac4ac08f0fb7e73aa9b91f5 정상 표시 확인 — 제목 김하온 붕붕 4팥·VectorType·조회 100·좋아요 2·북마크 0·댓글 3·공개, 다음은 5번 vectortype타자기 V2)"
+    },
     {
      "at": "02:41",
      "text": "엔트리 홍보 13칸 순환 새 바퀴 3번 `charcoal horizon타이포` 게시 (normal_vector, 엔트리 이야기 최신순 목록 최상단 노출·바로 아래 02:34 bpdq 글·02:19 therealgoat 글·02:17 lemonmiffy 글·02:13 ꓽꓓ 글·02:10 normal_vector 글·02:07 나의이름가문비 글·02:01 bpdq 글·02:00 잔요 글·02:00 아자르AZAR 글, 작품 링크 https://playentry.org/project/6a57163249665d462e5cce30 정상 표시 확인 — 제목 charcoal horizon타이포·VectorType·조회 87·좋아요 3·북마크 1·댓글 2·공개, 다음은 4번 김하온 붕붕 4팥)"
